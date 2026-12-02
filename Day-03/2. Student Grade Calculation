@@ -14,17 +14,19 @@ s4=int(input())
 s5=int(input())
 tot=s1+s2+s3+s4+s5
 avg=tot/5
-print("tot:",tot)
-print("avg:",avg)
-if(avg>=90 and avg<=100):
-    print("Grade A")
-elif(avg>=80 and avg<90):
-    print("Grade B")
-elif(avg>=70 and avg<80):
-    print("Grade C")
-elif(avg>=60 and avg<70):
-    print("Grade D")
-elif(avg>=50 and avg<60):
-    print("Grade E")
+print("Total Marks:",tot)
+print(f"Average Marks: {avg:.2f}")
+if avg>=90:
+    print("Grade: A")
+elif avg>=80:
+    print("Grade: B")
+elif avg>=70:
+    print("Grade: C")
+elif avg>=60:
+    print("Grade: D")
+elif avg>=50:
+    print("Grade: E")
 else:
-    print("Fail")
+    print("Grade: Fail")
+
+    
