@@ -1,11 +1,11 @@
 # A college evaluates students based on their total marks in five subjects. The grading system is:
-90–100: Grade A
-80–89: Grade B
-70–79: Grade C
-60–69: Grade D
-50–59: Grade E
-Below 50: Fail
-Write a program to calculate the total, average, and grade of a student.
+# 90–100: Grade A
+# 80–89: Grade B
+# 70–79: Grade C
+# 60–69: Grade D
+# 50–59: Grade E
+# Below 50: Fail
+# Write a program to calculate the total, average, and grade of a student.
 
 s1=int(input())
 s2=int(input())
