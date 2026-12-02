@@ -1,0 +1,30 @@
+# A college evaluates students based on their total marks in five subjects. The grading system is:
+90–100: Grade A
+80–89: Grade B
+70–79: Grade C
+60–69: Grade D
+50–59: Grade E
+Below 50: Fail
+Write a program to calculate the total, average, and grade of a student.
+
+s1=int(input())
+s2=int(input())
+s3=int(input())
+s4=int(input())
+s5=int(input())
+tot=s1+s2+s3+s4+s5
+avg=tot/5
+print("tot:",tot)
+print("avg:",avg)
+if(avg>=90 and avg<=100):
+    print("Grade A")
+elif(avg>=80 and avg<90):
+    print("Grade B")
+elif(avg>=70 and avg<80):
+    print("Grade C")
+elif(avg>=60 and avg<70):
+    print("Grade D")
+elif(avg>=50 and avg<60):
+    print("Grade E")
+else:
+    print("Fail")
