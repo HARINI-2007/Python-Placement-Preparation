@@ -7,7 +7,15 @@
 
 acc_bal=int(input())
 withamnt=int(input())
-if withamnt>0 and withamnt%100==0 and acc_bal>withamnt and (acc_bal-withamnt>1000):
-     print("Withdrawal Validated \n Balance:",acc_bal-withamnt)
+bal=acc_bal-withamnt
+if withamnt<=0:
+    print("Invalid withdrawal amount")
+elif withamnt%100!=0:
+    print("Withdrawal amount must be a multiple of 100")
+elif acc_bal<withamnt:
+    print("Insufficient balance")
+elif bal<1000:
+    print("Minimum balance of Rs. 1000 must be maintained")
 else:
-    print("Withdrawal rejected ")
+    print("Remaining Balance:", bal)
+
