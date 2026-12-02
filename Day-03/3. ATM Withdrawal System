@@ -7,7 +7,7 @@ Write a program to validate the withdrawal and display the remaining balance or 
 
 acc_bal=int(input())
 withamnt=int(input())
-if withamnt>0 and acc_bal>withamnt and (acc_bal-withamnt>1000):
+if withamnt>0 and withamnt%100==0 and acc_bal>withamnt and (acc_bal-withamnt>1000):
      print("Withdrawal Validated \n Balance:",acc_bal-withamnt)
 else:
     print("Withdrawal rejected ")
