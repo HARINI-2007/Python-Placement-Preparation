@@ -4,16 +4,17 @@
 amnt=int(input())
 if amnt>10000:
     dis=(amnt*20)/100
-    print("dis:",dis)
-    print("final bill:",amnt-dis)
-    
-elif amnt>5000 and amnt<10000:
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {(amnt-dis):.2f}")
+elif amnt>=5000 and amnt<=10000:
     dis=(amnt*10)/100
-    print("dis:",dis)
-    print("final bill:",amnt-dis)
-elif amnt>2000 and amnt<5000:
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {(amnt-dis):.2f}")
+elif amnt>=2000 and amnt<5000:
     dis=(amnt*5)/100
-    print("dis:",dis)
-    print("final bill:",amnt-dis)
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {(amnt-dis):.2f}")
 else:
-    print(amnt)
+    dis = 0
+    print(f"Discount Amount: {dis:.2f}")
+    print(f"Final Bill: {(amnt-dis):.2f}")
