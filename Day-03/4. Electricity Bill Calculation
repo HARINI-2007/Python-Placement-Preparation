@@ -1,0 +1,17 @@
+#An electricity board calculates the bill based on the number of units consumed:
+First 100 units: ₹2 per unit.
+101–200 units: ₹3 per unit.
+201–300 units: ₹5 per unit.
+Above 300 units: ₹7 per unit.
+Write a program to calculate the electricity bill based on the units consumed.
+
+units=int(input())
+if units>0 and units<100:
+    print(units*2)
+elif units>100 and units<=200:
+    print(units*3)
+elif units>200 and units <=300:
+    print(units*5)
+else:
+    print(units*7)
+    
