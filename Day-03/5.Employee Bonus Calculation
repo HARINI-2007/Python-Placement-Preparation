@@ -1,3 +1,10 @@
+# A company provides bonuses based on employee experience:
+# More than 10 years: 20% bonus.
+# 6–10 years: 15% bonus.
+# 3–5 years: 10% bonus.
+# Less than 3 years: 5% bonus.
+# Write a program to calculate the employee's bonus and final salary.
+
 sal=int(input())
 exp=int(input())
 if exp>10:
