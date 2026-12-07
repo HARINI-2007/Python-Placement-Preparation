@@ -1,17 +1,15 @@
 n = int(input())
-
-if n == 0:
+if n==0:
     print("1")
 else:
-    sum_digits = 0
-    while n > 0:
-        digit = n % 10
-        factorial = 1
+    sum_digits=0
+    while n>0:
+        digit=n%10
+        factorial=1
 
         for i in range(1, digit + 1):
-            factorial *= i
+            factorial*=i
 
-        sum_digits += factorial
-        n //= 10
-
+        sum_digits+=factorial
+        n//=10
     print(sum_digits)
