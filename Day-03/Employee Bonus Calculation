@@ -1,0 +1,13 @@
+sal=int(input())
+exp=int(input())
+if exp>10:
+    bonus=(sal*20)/100
+elif exp>=6 and exp<=10:
+    bonus=(sal*15)/100
+elif exp>=3 and exp<=5:
+    bonus=(sal*10)/100
+else:
+    bonus=(sal*5)/100
+
+print("Bonus: Rs.",bonus)
+print("Final Salary: Rs.",sal+bonus)
