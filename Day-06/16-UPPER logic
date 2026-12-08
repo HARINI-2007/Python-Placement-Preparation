@@ -1,0 +1,10 @@
+string=input()
+res=""
+for ch in string:
+  asciich=ord(ch)
+  if asciich>=97 and asciich<=122:
+    asciich=asciich-32
+    res+=chr(asciich)
+  else:
+    res+=ch
+print(res)
