@@ -1,3 +1,5 @@
-s=input()
-i=int(input())
-print(s[i])
+n=input()
+l=len(n)
+print(n[0],end=" ")
+print(n[l//2],end=" ")
+print(n[-1])
