@@ -1,13 +1,15 @@
-s=input()
-for i in range(len(s)):
-    seen=False
-    for j in range(i):
-        if s[i]==s[j]:
-            seen=True
-            break
-    if not seen:
-        n=0
-        for c in s:
-            if c==s[i]:
-                n+=1
-        print(s[i],n)
+n=input()
+u=l=d=s=0
+for i in n:
+  if i.isupper():
+    u+=1
+  elif i.islower():
+    l+=1
+  elif i.isdigit():
+    d+=1
+  else:
+    s+=1
+print(u)
+print(l)
+print(d)
+print(s)
