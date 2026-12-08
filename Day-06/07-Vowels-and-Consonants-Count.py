@@ -1,10 +1,10 @@
-s=input()
-v=0
-c=0
-for x in s:
-    if x in "aeiouAEIOU":
-        v+=1
-    elif ("a"<=x<="z") or ("A"<=x<="Z"):
-        c+=1
-print("Vowels:",v)
-print("Consonants:",c)
+n=input()
+v=c=0
+vl=['a','e','i','o','u']
+for i in n:
+    if i.isalpha():
+        if i.lower() in vl:
+            v+=1
+        else:
+            c+=1
+print(v,c)
