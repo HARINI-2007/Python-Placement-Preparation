@@ -1,16 +1,11 @@
-s=input()
-sub=input()
+text=input()
+pattern=input()
 found=False
-for i in range(len(s)-len(sub)+1):
-    ok=True
-    for j in range(len(sub)):
-        if s[i+j]!=sub[j]:
-            ok=False
-            break
-    if ok:
-        found=True
-        break
-if found:
-    print("Found")
+for index in range(len(text)-len(pattern)+1):
+  if text[index:index+len(pattern)]==pattern:
+    found=True
+    break
+if found==True:
+  print("YES")
 else:
-    print("Not Found")
+  print("NO")
