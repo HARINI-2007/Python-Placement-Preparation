@@ -1,0 +1,9 @@
+a=input()
+al=a.split()
+for i in range(len(al)):
+  ac=ord(al[i][0])
+  if ac>=97 and ac<=122:
+    ac=ac-32
+  print(chr(ac),end="")
+  if i!=len(al)-1:
+    print(".",end="")
