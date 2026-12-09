@@ -1,0 +1,8 @@
+li=list(map(int,input().split()))
+suml=0
+prod=1
+for i in li :
+  suml+=i
+  prod*=i
+print(suml)
+print(prod)
