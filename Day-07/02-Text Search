@@ -1,0 +1,17 @@
+a=input().lower()
+w=input().lower()
+c=0
+ind=False
+for i in a.split():
+  if i==w:
+    c=c+1
+    ind=True
+if ind==True:
+  print("Found: Yes")
+  print("Occurrences:",c)
+else:
+  print("Found: No")
+  print("Occurrences:",c)
+    
+    
+  
