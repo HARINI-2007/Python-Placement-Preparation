@@ -1,0 +1,21 @@
+n=int(input())
+li=list(map(int,input().split()))
+pos=[]
+neg=[]
+z=[]
+for i in li:
+  if i>0:
+    pos.append(i)
+  elif i==0:
+    z.append(i)
+  else:
+    neg.append(i)
+if len(pos)==0:
+  print()
+else:
+  print(*pos)
+if len(neg)==0:
+  print()
+else:
+  print(*neg)
+    
