@@ -1,0 +1,20 @@
+a=input()
+b=input()
+al=list(a)
+bl=list(b)
+if len(a)!=len(b):
+  print("NO")
+else:
+  for i in range(0,len(a)):
+    for j in range(0,len(a)-i-1):
+      if al[j]>al[j+1]:
+        al[j],al[j+1]=al[j+1],al[j]
+      if bl[j]>bl[j+1]:
+        bl[j],bl[j+1]=bl[j+1],bl[j]
+  if al==bl:
+    print("YES")
+  else:
+    print("NO")
+  
+
+ 
