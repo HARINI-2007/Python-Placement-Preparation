@@ -1,0 +1,14 @@
+n=int(input())
+li=list(map(int,input().split()))
+oi=input().split()
+ol=list(oi)
+if ol[0]=='D':
+  a=int(ol[1])
+  li.pop(a)
+else:
+  li[int(ol[1])]=int(ol[2])
+if len(li)==0:
+  print("EMPTY")
+else:
+  for i in li:
+    print(i,end=" ")
