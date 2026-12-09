@@ -1,0 +1,10 @@
+n=int(input())
+li=list(map(int,input().split()))
+b=li.copy()
+target=int(input())
+for i in li:
+  if i==target:
+    b.remove(i)
+print(*b)
+if len(b)==0:
+  print()
