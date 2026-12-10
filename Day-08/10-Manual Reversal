@@ -1,5 +1,10 @@
 n=int(input())
 li=list(map(int,input().split()))
-li=li[: : -1]
+start=0
+end=size-1
+while start<end:
+  li[start],li[end]=li[end],li[start]
+  start+=1
+  end-=1
 for i in li:
   print(i,end=" ")
