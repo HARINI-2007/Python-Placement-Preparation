@@ -1,0 +1,6 @@
+n=int(input())
+tu=tuple(map(int,input().split()))
+if tu[: : -1]==tu:
+  print("YES")
+else:
+  print("NO")
