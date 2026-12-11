@@ -1,0 +1,7 @@
+r,c=map(int,input().split())
+li=[]
+for row in range(0,r):
+  row_list=list(map(int,input().split()))
+  li.append(row_list)
+for i in li:
+  print(*i)
