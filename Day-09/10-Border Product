@@ -1,0 +1,13 @@
+r,c=map(int,input().split())
+li=[]
+product=1
+for i in range(0,r):
+  row_list=list(map(int,input().split()))
+  li.append(row_list)
+for row in range(0,r):
+  for col in range(0,c):
+    if row==0 or row==r-1 or col==0 or col==c-1:
+      a=li[row][col]
+      product*=a
+
+print(product)
